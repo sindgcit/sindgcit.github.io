@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Convênios - SINDGCIT</title>
+  <link rel="canonical" href="https://sindgcit.github.io/convenios.html" />
+  <link rel="icon" href="https://i.imgur.com/CvIjTh6.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+  <meta name="description" content="Convênios e parcerias do SINDGCIT para os Guardas Civis Municipais de Timon: academias, saúde, ótica, Sesc e serviços.">
+  <style>
+    .conv-topo{
+      background: var(--azul-escuro);
+      color:#fff;
+      text-align:center;
+      padding: 36px 16px 30px;
+    }
+    .conv-topo img{ width:92px; height:92px; border-radius:50%; object-fit:cover; background:#fff; }
+    .conv-topo h1{ margin:12px 0 6px; font-size:1.8rem; }
+    .conv-topo p{ margin:0 auto; max-width:640px; opacity:.92; }
+
+    .conv-filtros{ display:flex; flex-wrap:wrap; gap:8px; justify-content:center; margin: 0 0 6px; }
+    .conv-filtros button{
+      font: inherit; font-weight:700; font-size:.92rem;
+      background:#fff; color:var(--azul-escuro);
+      border:2px solid var(--azul-escuro); border-radius:999px;
+      padding:8px 14px; cursor:pointer; min-height:44px;
+    }
+    .conv-filtros button[aria-pressed="true"]{ background:var(--azul-escuro); color:#fff; }
+
+    .conv-grade{
+      display:grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap:14px;
+      margin-top:14px;
+    }
+    .conv-card{
+      background:#fff;
+      border:1px solid var(--cinza-borda);
+      border-top:5px solid var(--azul);
+      border-radius:10px;
+      padding:16px;
+      display:flex; flex-direction:column; gap:8px;
+    }
+    .conv-card[data-cat="academia"]{ border-top-color:#c8102e; }
+    .conv-card[data-cat="saude"]{ border-top-color:#2e7d32; }
+    .conv-card[data-cat="lazer"]{ border-top-color:#0055aa; }
+    .conv-card[data-cat="servicos"]{ border-top-color:#e07b00; }
+    .conv-tag{
+      align-self:flex-start; font-size:.78rem; font-weight:700; letter-spacing:.04em;
+      text-transform:uppercase; color:#555; background:#eef1f6; border-radius:4px; padding:2px 8px;
+    }
+    .conv-card h3{ margin:0; color:var(--azul-escuro); font-size:1.2rem; }
+    .conv-beneficio{
+      font-weight:800; font-size:1.15rem; color:#c8102e; margin:0;
+    }
+    .conv-card p{ margin:0; }
+    .conv-quem{ font-size:.92rem; color:#555; }
+    .conv-card a{ color:var(--azul); font-weight:700; }
+
+    .conv-como ol{ padding-left:20px; margin:8px 0 0; }
+    .conv-como li{ margin-bottom:6px; }
+    .conv-aviso{ font-size:.92rem; color:#555; }
+    .voltar{ display:inline-block; margin: 0 16px; font-weight:700; color:var(--azul-escuro); }
+  </style>
+</head>
+<body>
+
+  <header class="conv-topo">
+    <img src="logo.jpeg" alt="Logo do SINDGCIT">
+    <h1>Convênios do SINDGCIT</h1>
+    <p>Parcerias com descontos e condições especiais para os Guardas Civis Municipais de Timon filiados ao sindicato.</p>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="index.html">Página Inicial</a></li>
+      <li><a href="index.html#noticias">Notícias</a></li>
+      <li><a href="index.html#comunicados">Comunicados</a></li>
+      <li><a href="convenios.html" aria-current="page">Convênios</a></li>
+      <li><a href="index.html#fale-conosco">Fale Conosco</a></li>
+    </ul>
+  </nav>
+
+  <section>
+    <h2>Nossos parceiros</h2>
+    <div class="conv-filtros" role="group" aria-label="Filtrar convênios por categoria">
+      <button type="button" data-filtro="todos" aria-pressed="true">Todos</button>
+      <button type="button" data-filtro="academia" aria-pressed="false">Academias</button>
+      <button type="button" data-filtro="saude" aria-pressed="false">Saúde</button>
+      <button type="button" data-filtro="lazer" aria-pressed="false">Lazer e cultura</button>
+      <button type="button" data-filtro="servicos" aria-pressed="false">Produtos e serviços</button>
+    </div>
+
+    <div class="conv-grade">
+
+      <article class="conv-card" data-cat="academia">
+        <span class="conv-tag">Academia</span>
+        <h3>Academia Club Fitness</h3>
+        <p class="conv-beneficio">Mensalidade de R$ 60,00</p>
+        <p class="conv-quem">Para Guardas Municipais de Timon.</p>
+      </article>
+
+      <article class="conv-card" data-cat="academia">
+        <span class="conv-tag">Academia</span>
+        <h3>Academia Mega Fit</h3>
+        <p class="conv-beneficio">Mensalidade de R$ 75,00</p>
+        <p class="conv-quem">Para Guardas Municipais de Timon.</p>
+      </article>
+
+      <article class="conv-card" data-cat="academia">
+        <span class="conv-tag">Academia</span>
+        <h3>Lions Fitness</h3>
+        <p class="conv-beneficio">10% de desconto</p>
+        <p class="conv-quem">Para Guardas Municipais, em parceria com o SINDGCIT.</p>
+        <p><a href="https://www.instagram.com/lionsfitness_academia/" target="_blank" rel="noopener">@lionsfitness_academia</a></p>
+      </article>
+
+      <article class="conv-card" data-cat="saude">
+        <span class="conv-tag">Saúde</span>
+        <h3>Amanda Carvalho – Psicóloga Clínica</h3>
+        <p class="conv-beneficio">50% de desconto</p>
+        <p>Psicoterapia e avaliação psicológica online. Atendimento a adolescentes, adultos e casais. CRP 06/130802.</p>
+        <p class="conv-quem">Para associados e seus dependentes.</p>
+        <p><a href="https://www.instagram.com/psicoamandacarvalho/" target="_blank" rel="noopener">@psicoamandacarvalho</a></p>
+      </article>
+
+      <article class="conv-card" data-cat="lazer">
+        <span class="conv-tag">Lazer e cultura</span>
+        <h3>Sesc</h3>
+        <p class="conv-beneficio">Convênio renovado</p>
+        <p>Acesso aos serviços e atividades do Sesc para conveniados com a Credencial do Sesc.</p>
+        <p class="conv-quem">Para filiados. Consulte o sindicato sobre a credencial.</p>
+      </article>
+
+      <article class="conv-card" data-cat="servicos">
+        <span class="conv-tag">Ótica</span>
+        <h3>ZL Ótica – Boutique dos Óculos</h3>
+        <p class="conv-beneficio">Condições especiais</p>
+        <p>Parceria firmada com a ZL Ótica e a Boutique dos Óculos Distribuidora.</p>
+        <p class="conv-quem">Para filiados. Consulte o sindicato sobre os descontos.</p>
+      </article>
+
+      <article class="conv-card" data-cat="servicos">
+        <span class="conv-tag">Serviços</span>
+        <h3>Tá Limpo Higienizações</h3>
+        <p class="conv-beneficio">Condições especiais</p>
+        <p>Higienização de sofás, tapetes, carpetes, colchões e bancos de carro, com atendimento a domicílio.</p>
+        <p>WhatsApp: <a href="https://wa.me/5586988810354" target="_blank" rel="noopener">(86) 98881-0354</a> (Jean) · <a href="https://www.instagram.com/higienizacaotalimpo/" target="_blank" rel="noopener">@higienizacaotalimpo</a></p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="conv-como">
+    <h2>Como usar os convênios</h2>
+    <ol>
+      <li>Esteja em dia com a filiação ao SINDGCIT.</li>
+      <li>Ao contratar o serviço, informe que é Guarda Civil Municipal filiado ao sindicato.</li>
+      <li>Em caso de dúvida sobre valores ou documentos exigidos, fale com o sindicato antes.</li>
+    </ol>
+    <p class="conv-aviso">Valores e condições podem mudar conforme cada parceiro. Contato do SINDGCIT: (86) 99818-1671 · <a href="mailto:sindgcit21@gmail.com">sindgcit21@gmail.com</a></p>
+    <p class="conv-aviso">Ainda não é filiado? <a href="modelo_filiação.pdf" target="_blank">Baixe a ficha de filiação</a>.</p>
+  </section>
+
+  <p><a class="voltar" href="index.html">← Voltar para a página inicial</a></p>
+
+  <footer>
+    <p>© 2026 - Sindicato dos Guardas Civis Municipais de Timon - SINDGCIT</p>
+    <p>CNPJ: 10.628.195/0001-72 | Endereço: Avenida Tiúba, nº 2020, Bairro: Cícero Ferraz | Email: <a href="mailto:sindgcit21@gmail.com">sindgcit21@gmail.com</a> | Telefone: (86) 99818-1671</p>
+  </footer>
+
+  <script>
+    (function () {
+      var botoes = document.querySelectorAll('.conv-filtros button');
+      var cards = document.querySelectorAll('.conv-card');
+      botoes.forEach(function (b) {
+        b.addEventListener('click', function () {
+          var f = b.getAttribute('data-filtro');
+          botoes.forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+          cards.forEach(function (c) {
+            c.hidden = !(f === 'todos' || c.getAttribute('data-cat') === f);
+          });
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
