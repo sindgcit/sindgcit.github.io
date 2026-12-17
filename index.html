@@ -17,7 +17,7 @@
   <link rel="icon" href="https://i.imgur.com/CvIjTh6.png" type="image/png">
   
   <!-- CSS -->
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=2">
   
   <!-- SEO básico -->
   <meta name="description" content="Sindicato dos Guardas Civis Municipais de Timon - Defesa, valorização e representação da categoria">
@@ -26,12 +26,13 @@
 </head>
 <body>
 
-    <!-- BANNER -->
-    <header class="banner">
-        <!-- usar link direto de imagem do Imgur -->
-        <img src="https://i.imgur.com/V6MacJ2.png" alt="SINDGCIT Banner">
-        <div class="banner-text">
+    <!-- TOPO -->
+    <header class="topo" id="inicio">
+        <div class="topo-conteudo">
+            <img src="logo.jpeg" alt="Logo do SINDGCIT" width="1119" height="1049">
+            <div>
             <h1>SINDGCIT - Sindicato dos Guardas Civis de Timon</h1>
+            <p class="chamada">Unidos pela valorização e defesa da categoria. Representando e defendendo os interesses dos Guardas Civis Municipais de Timon.</p>
             <!-- A partir de 18/12/2026 (posse) vale este texto. Antes disso, o script logo abaixo mostra a gestão anterior. -->
             <p id="gestao">Gestão 2027/2029 - Rumo ao Futuro | Presidente Guilherme Sales</p>
             <script>
@@ -39,84 +40,30 @@
                 document.getElementById("gestao").textContent = "Presidente Felipe Martins | Nova diretoria toma posse em 18/12/2026";
             }
             </script>
+            </div>
+            <div class="acoes">
+                <a class="botao" href="#filiacao">Filie-se</a>
+                <a class="botao claro" href="convenios.html">Ver convênios</a>
+                <a class="botao claro" href="treino.html">Treino da Guarda</a>
+            </div>
         </div>
     </header>
 
     <!-- MENU -->
-    <nav>
-        <ul>
-            <li><a href="#inicio">Página Inicial</a></li>
+    <nav aria-label="Menu principal">
+        <button class="menu-botao" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+        <ul id="menu">
+            <li><a href="#noticias">Notícias</a></li>
+            <li><a href="convenios.html">Convênios</a></li>
+            <li><a href="treino.html">Treino</a></li>
             <li><a href="#quem-somos">Quem Somos</a></li>
             <li><a href="#diretoria">Diretoria</a></li>
-            <li><a href="#noticias">Notícias</a></li>
             <li><a href="#oficios">Ofícios</a></li>
-          <li><a href="convenios.html">Convênios</a></li>
-            <li><a href="treino.html">Treino</a></li>
             <li><a href="#comunicados">Comunicados</a></li>
+            <li><a href="#legislacao">Legislação</a></li>
             <li><a href="#fale-conosco">Fale Conosco</a></li>
         </ul>
     </nav>
-
-    <!-- INÍCIO -->
-    <section id="inicio">
-        <h2>Guardas Civis Municipais de Timon</h2>
-        <p>Unidos pela valorização e defesa da categoria.</p>
-        <p>Representando e defendendo os interesses dos Guardas Civis Municipais de Timon.</p>
-    </section>
-
-   <!-- QUEM SOMOS --> 
-<section id="quem-somos">
-    <h2>Quem Somos</h2>
-    <p>Fundado em 2008, o Sindicato dos Guardas Civis Municipais de Timon (SINDGCIT) nasceu com a missão de defender e representar os interesses de toda a categoria, promovendo valorização, união e condições dignas de trabalho.</p>
-    <p>Ao longo de sua trajetória, o SINDGCIT consolidou-se como uma entidade combativa e unificadora, enfrentando desafios estruturais e administrativos, e conquistando importantes avanços, como a gratificação por risco de morte e a melhoria gradual das condições de trabalho dos Guardas Municipais.</p>
-    <p>Nosso compromisso é proteger os direitos da categoria, garantindo respeito, reconhecimento e melhores condições para o exercício da função pública.</p>
-
-    <h3>Sobre a GCM Timon</h3>
-    <p>A Guarda Civil Municipal (GCM) de Timon é um órgão de segurança pública dedicado à proteção sistemática dos munícipes. Fundada em 2008, a GCM possui formação rigorosa, com 800 horas de curso, estágio anual de qualificação e guardas especializados em motopatrulhamento, patrulhamento tático, apoio escolar e atendimento à Lei Maria da Penha.</p>
-    <p>O Supremo Tribunal Federal (STF) reconhece que integrantes das Guardas Municipais têm isonomia de direitos com outros órgãos de segurança, podendo portar armas inclusive em período de folga.</p>
-
-    <!-- POST DE IMAGENS -->
-    <blockquote class="imgur-embed-pub" lang="en" data-id="a/RpvH4qQ" data-context="false">
-        <a href="//imgur.com/a/RpvH4qQ"></a>
-    </blockquote>
-    <script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
-</section>
-
-    <!-- DIRETORIA -->
-<section id="diretoria">
-    <h2>Diretoria 2027/2029</h2>
-    <p>Chapa <strong>Rumo ao Futuro</strong>, eleita em 2 de dezembro de 2026. Mandato de 18/12/2026 a 18/12/2029.</p>
-    <h3>Diretoria Executiva</h3>
-    <ul class="diretoria">
-        <li><span>Presidente</span><strong>Guilherme Sales</strong></li>
-        <li><span>Vice-Presidente</span><strong>Danilo Rego</strong></li>
-        <li><span>Secretário-Geral</span><strong>Felipe Martins</strong></li>
-        <li><span>Secretário de Finanças</span><strong>Talysson Alves</strong></li>
-        <li><span>Secretário de Assuntos Jurídicos</span><strong>Samuel Santos</strong></li>
-        <li><span>Secretário de Relações Institucionais, Imprensa e Comunicação</span><strong>Rafael Mesquita</strong></li>
-        <li><span>Secretário de Cultura, Esporte e Lazer</span><strong>Fabricio Silva</strong></li>
-    </ul>
-    <h3>Suplentes da Diretoria</h3>
-    <ul class="diretoria">
-        <li><span>1º suplente</span><strong>Leyliane Gonçalves</strong></li>
-        <li><span>2º suplente</span><strong>Lucas Barros</strong></li>
-        <li><span>3º suplente</span><strong>Caio Reis</strong></li>
-        <li><span>4º suplente</span><strong>Bruno Araújo</strong></li>
-        <li><span>5º suplente</span><strong>Roberson Costa</strong></li>
-    </ul>
-    <h3>Conselho Fiscal</h3>
-    <ul class="diretoria">
-        <li><span>Presidente</span><strong>Raimundo Freitas</strong></li>
-        <li><span>Vice-Presidente</span><strong>Victor Luz</strong></li>
-        <li><span>Secretário</span><strong>Anderson Paulo</strong></li>
-    </ul>
-    <h3>Suplentes do Conselho Fiscal</h3>
-    <ul class="diretoria">
-        <li><span>1º suplente</span><strong>Marcos Costa</strong></li>
-        <li><span>2º suplente</span><strong>Naylso Melo</strong></li>
-        <li><span>3º suplente</span><strong>Francisco Cunha</strong></li>
-    </ul>
-</section>
 
     <!-- NOTÍCIAS -->
     <section id="noticias">
@@ -156,6 +103,14 @@
     </article>
 
     <!-- NOTICIAS-AUTO: novas notícias entram logo abaixo desta linha, da mais nova para a mais antiga -->
+    <article id="matriz-senasp-2026">
+        <p class="data-noticia">16/12/2026</p>
+        <h3>Senasp lança nova Matriz Curricular Nacional para a formação em segurança pública</h3>
+        <p>A Secretaria Nacional de Segurança Pública (Senasp) lançou em 16 de dezembro a nova Matriz Curricular Nacional, documento que orienta os cursos de formação e capacitação das instituições do Susp. Ela atualiza a edição de 2014. O ministério cita as guardas civis entre as forças abrangidas, junto com as polícias Militar e Civil e os bombeiros.</p>
+        <p>Para o guarda, a matriz serve de referência para os próximos cursos. A notícia oficial não informa a carga horária, o prazo de adaptação nem o que muda no curso das guardas.</p>
+        <p><a href="https://www.gov.br/mj/pt-br/assuntos/noticias/senasp-lanca-nova-matriz-curricular-nacional-para-integrar-a-formacao-dos-profissionais-de-seguranca-publica" target="_blank" rel="noopener">Leia a matéria completa (Ministério da Justiça e Segurança Pública)</a></p>
+    </article>
+
     <article id="tiajuda-botao-gcm">
         <p class="data-noticia">16/12/2026</p>
         <h3>TiAjuda: botão de emergência do aplicativo aciona a central da GCM</h3>
@@ -320,6 +275,60 @@
         </article>
     </section>
 
+    <!-- QUEM SOMOS --> 
+<section id="quem-somos">
+    <h2>Quem Somos</h2>
+    <p>Fundado em 2008, o Sindicato dos Guardas Civis Municipais de Timon (SINDGCIT) nasceu com a missão de defender e representar os interesses de toda a categoria, promovendo valorização, união e condições dignas de trabalho.</p>
+    <p>Ao longo de sua trajetória, o SINDGCIT consolidou-se como uma entidade combativa e unificadora, enfrentando desafios estruturais e administrativos, e conquistando importantes avanços, como a gratificação por risco de morte e a melhoria gradual das condições de trabalho dos Guardas Municipais.</p>
+    <p>Nosso compromisso é proteger os direitos da categoria, garantindo respeito, reconhecimento e melhores condições para o exercício da função pública.</p>
+
+    <h3>Sobre a GCM Timon</h3>
+    <p>A Guarda Civil Municipal (GCM) de Timon é um órgão de segurança pública dedicado à proteção sistemática dos munícipes. Fundada em 2008, a GCM possui formação rigorosa, com 800 horas de curso, estágio anual de qualificação e guardas especializados em motopatrulhamento, patrulhamento tático, apoio escolar e atendimento à Lei Maria da Penha.</p>
+    <p>O Supremo Tribunal Federal (STF) reconhece que integrantes das Guardas Municipais têm isonomia de direitos com outros órgãos de segurança, podendo portar armas inclusive em período de folga.</p>
+
+    <!-- POST DE IMAGENS -->
+    <blockquote class="imgur-embed-pub" lang="en" data-id="a/RpvH4qQ" data-context="false">
+        <a href="//imgur.com/a/RpvH4qQ"></a>
+    </blockquote>
+    <script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
+</section>
+
+    <!-- DIRETORIA -->
+<section id="diretoria">
+    <h2>Diretoria 2027/2029</h2>
+    <p>Chapa <strong>Rumo ao Futuro</strong>, eleita em 2 de dezembro de 2026. Mandato de 18/12/2026 a 18/12/2029.</p>
+    <h3>Diretoria Executiva</h3>
+    <ul class="diretoria">
+        <li><span>Presidente</span><strong>Guilherme Sales</strong></li>
+        <li><span>Vice-Presidente</span><strong>Danilo Rego</strong></li>
+        <li><span>Secretário-Geral</span><strong>Felipe Martins</strong></li>
+        <li><span>Secretário de Finanças</span><strong>Talysson Alves</strong></li>
+        <li><span>Secretário de Assuntos Jurídicos</span><strong>Samuel Santos</strong></li>
+        <li><span>Secretário de Relações Institucionais, Imprensa e Comunicação</span><strong>Rafael Mesquita</strong></li>
+        <li><span>Secretário de Cultura, Esporte e Lazer</span><strong>Fabricio Silva</strong></li>
+    </ul>
+    <h3>Suplentes da Diretoria</h3>
+    <ul class="diretoria">
+        <li><span>1º suplente</span><strong>Leyliane Gonçalves</strong></li>
+        <li><span>2º suplente</span><strong>Lucas Barros</strong></li>
+        <li><span>3º suplente</span><strong>Caio Reis</strong></li>
+        <li><span>4º suplente</span><strong>Bruno Araújo</strong></li>
+        <li><span>5º suplente</span><strong>Roberson Costa</strong></li>
+    </ul>
+    <h3>Conselho Fiscal</h3>
+    <ul class="diretoria">
+        <li><span>Presidente</span><strong>Raimundo Freitas</strong></li>
+        <li><span>Vice-Presidente</span><strong>Victor Luz</strong></li>
+        <li><span>Secretário</span><strong>Anderson Paulo</strong></li>
+    </ul>
+    <h3>Suplentes do Conselho Fiscal</h3>
+    <ul class="diretoria">
+        <li><span>1º suplente</span><strong>Marcos Costa</strong></li>
+        <li><span>2º suplente</span><strong>Naylso Melo</strong></li>
+        <li><span>3º suplente</span><strong>Francisco Cunha</strong></li>
+    </ul>
+</section>
+
     <!-- OFÍCIOS -->
     <section id="oficios">
         <h2>Ofícios</h2>
@@ -367,6 +376,21 @@
         </article>
     </section>
 
+    <section id="legislacao">
+    <h2>Legislação da GCM Timon</h2>
+    <p>Abaixo estão os documentos legais que regem a atuação da Guarda Civil Municipal de Timon:</p>
+    <ul>
+        <li><a href="https://drive.google.com/file/d/17_6IMLN4-tdApr0bU-6dy1XC4-uAAiUd/view?usp=sharing" target="_blank">LEIS MUNICIPAIS.pdf</a></li>
+    </ul>
+</section>
+
+    <!-- Ficha de Filiação -->
+  <section class="filiacao" id="filiacao">
+    <h2>Ficha de Filiação</h2>
+    <p>Clique abaixo para baixar e preencher a ficha de filiação ao SINDGCIT:</p>
+    <a href="modelo_filiação.pdf" target="_blank" class="botao">Baixar Ficha de Filiação</a>
+    </section>
+
     <!-- FALE CONOSCO -->
     <section id="fale-conosco">
         <h2>Fale Conosco</h2>
@@ -384,26 +408,40 @@
         </form>
     </section>
 
-    <section id="legislacao">
-    <h2>Legislação da GCM Timon</h2>
-    <p>Abaixo estão os documentos legais que regem a atuação da Guarda Civil Municipal de Timon:</p>
-    <ul>
-        <li><a href="https://drive.google.com/file/d/17_6IMLN4-tdApr0bU-6dy1XC4-uAAiUd/view?usp=sharing" target="_blank">LEIS MUNICIPAIS.pdf</a></li>
-    </ul>
-</section>
-    
-    <!-- Ficha de Filiação -->
-  <section class="filiacao">
-    <h2>Ficha de Filiação</h2>
-    <p>Clique abaixo para baixar e preencher a ficha de filiação ao SINDGCIT:</p>
-    <a href="modelo_filiação.pdf" target="_blank" class="botao">Baixar Ficha de Filiação</a>
-    </section>
-    
     <!-- RODAPÉ -->
     <footer>
         <p>© 2026 - Sindicato dos Guardas Civis Municipais de Timon - SINDGCIT</p>
         <p>CNPJ: 10.628.195/0001-72 | Endereço: Avenida Tiúba, nº 2020, Bairro: Cícero Ferraz | Email: <a href="mailto:sindgcit21@gmail.com">sindgcit21@gmail.com</a> | Telefone: (86) 99818-1671</p>
     </footer>
+
+    <script>
+    (function () {
+        // Menu recolhido no celular
+        var nav = document.querySelector("nav"), bt = nav.querySelector(".menu-botao");
+        function menu(aberto) { nav.classList.toggle("aberto", aberto); bt.setAttribute("aria-expanded", aberto); }
+        nav.classList.add("com-botao");
+        bt.addEventListener("click", function () { menu(!nav.classList.contains("aberto")); });
+        nav.querySelector("ul").addEventListener("click", function (e) { if (e.target.closest("a")) menu(false); });
+
+        // Mostra as 8 notícias mais recentes; o botão abre as demais
+        var sec = document.getElementById("noticias"), n = 0, antigas = [];
+        Array.prototype.forEach.call(sec.children, function (el) {
+            if (el.tagName === "ARTICLE") n++;
+            if (n > 8) { el.classList.add("antiga"); antigas.push(el); }
+        });
+        if (!antigas.length) return;
+        var mais = document.createElement("button");
+        mais.type = "button"; mais.className = "ver-mais"; mais.textContent = "Ver notícias anteriores";
+        function abrir() { sec.classList.remove("resumida"); mais.remove(); }
+        mais.addEventListener("click", function () { var a = antigas[0]; abrir(); a.tabIndex = -1; a.focus({ preventScroll: true }); });
+        sec.classList.add("resumida"); sec.appendChild(mais);
+        function conferir() {
+            var alvo = location.hash.length > 1 && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+            if (alvo && alvo.closest(".antiga") && sec.classList.contains("resumida")) { abrir(); alvo.scrollIntoView(); }
+        }
+        window.addEventListener("hashchange", conferir); conferir();
+    })();
+    </script>
 
 </body>
 </html>
